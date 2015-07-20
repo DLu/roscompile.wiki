@@ -4,6 +4,13 @@ roscompile is a tool that examines ROS (Catkin) packages, analyzes the files wit
 ## Dependencies
  * Checks for dependencies by looking in the source code and launch files. 
  * Inserts build and run dependencies into your package.xml
+ * Inserts dependencies into your CMakeLists.txt
+
+## CMakeLists.txt
+ * Automatically looks for msg/srv/action/dynamic_reconfigure definitions and ensures they are properly documented in the CMakeLists.txt
+
+## Legacy Comments
+ * Removes auto-generated comments from your CMakeLists.txt and package.xml
 
 ## Python
  * If you have python code, will automatically generate setup.py for you.
