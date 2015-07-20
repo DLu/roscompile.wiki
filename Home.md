@@ -12,6 +12,6 @@ roscompile is a tool that examines ROS (Catkin) packages, analyzes the files wit
  * If you use pluginlib, will search your code for PLUGINLIB_EXPORT_CLASS macros, and update your plugin xml accordingly. 
 
 ## People 
- * Reads the <author> and <maintainer> tags
+ * Reads the &lt;author> and &lt;maintainer> tags
  * Allows you to specify a canonical name and email address to replace all variants on your name 
  * 'dlu', 'Dave Lu', 'David Lu'', 'dlu@TODO' can all become 'David V. Lu!!'
